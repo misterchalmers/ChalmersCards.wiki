@@ -29,3 +29,5 @@
     - allow for a person on the web app to say "yes that person can come to our place"
     - user gets a reservation at the place
   + Something like that
+
+###### tags: `Twilio` 'Shelter Map' 'Church contact' 'Plaque'
