@@ -62,6 +62,6 @@ Feedback from a talk with Adeel at Project Spaces coworking space
     - you must hang on and be tenacious
 # Pitch your startup
  + a formal process where you send an email explaining what your startup is about
- (OPN-Ninja)[http://www.opn.ninja/pitchit-to/]
+[OPN-Ninja](http://www.opn.ninja/pitchit-to/)
 
 ###### tags : `resources` `systems` `call to action` `OPN-Ninja` `pitchit-to`
