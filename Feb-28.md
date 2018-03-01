@@ -1,5 +1,5 @@
 # Feedback from Adeel
-Feedback from a talk with Adeel at Project Spaces coworking space 
+Feedback from a talk with Adeel at Project Spaces coworking space
 ### Feedback from the point of view of a client
 
   + I have cluster of problems that contribute to me bieng in the state that I'm in and unless that probelm is resloved I'm going to be panhandling
@@ -60,5 +60,8 @@ Feedback from a talk with Adeel at Project Spaces coworking space
     - for example: an elected official with whom you've built a relationship will loose office
     - in this example, loosing this person may speed you towards your goal
     - you must hang on and be tenacious
-    
-###### tags : `resources` `systems` `call to action`
+# Pitch your startup
+ + a formal process where you send an email explaining what your startup is about
+ (OPN-Ninja)[http://www.opn.ninja/pitchit-to/]
+
+###### tags : `resources` `systems` `call to action` `OPN-Ninja` `pitchit-to`
